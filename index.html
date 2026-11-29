@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Manager Extended</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2933; background: #fbfaf7; }
+    h1 { margin-bottom: 0; }
+    h2 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+    #student-id { color: #52606d; margin-top: 0.25rem; }
+    form { display: grid; gap: 0.5rem; margin: 1.5rem 0; }
+    input, button, select { font: inherit; padding: 0.5rem; }
+    button { cursor: pointer; }
+    .row { display: flex; gap: 0.5rem; }
+    .row input, .row select { flex: 1; }
+    .task-item { border: 1px solid #cbd2d9; border-radius: 6px; padding: 0.75rem; margin-bottom: 0.75rem; background: #fff; }
+    .task-item.done .task-title { text-decoration: line-through; color: #7b8794; }
+    .task-title { font-weight: bold; margin: 0; }
+    .task-description { margin: 0.25rem 0; color: #52606d; }
+    .task-category { display: inline-block; font-size: 0.85rem; background: #e4ecf7; color: #1d4ed8; border-radius: 4px; padding: 0.1rem 0.5rem; margin: 0.25rem 0; }
+    .task-status { font-size: 0.9rem; margin: 0.25rem 0 0.5rem; }
+    #status-message { min-height: 1.5rem; font-weight: bold; }
+    #status-message.error { color: #b42318; }
+    :focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <h1>Task Manager Extended</h1>
+  <p>Student ID: <span id="student-id">73226</span></p>
+
+  <p id="status-message" role="status"></p>
+
+  <h2>New category</h2>
+  <div class="row">
+    <input type="text" id="new-category-name" placeholder="Category name" aria-label="New category name">
+    <button type="button" id="add-category-button">Add category</button>
+  </div>
+
+  <h2>New task</h2>
+  <form id="task-form">
+    <input type="text" id="task-title" placeholder="Task title" required>
+    <input type="text" id="task-description" placeholder="Description (optional)">
+    <select id="task-category" aria-label="Task category">
+      <option value="">No category</option>
+    </select>
+    <button type="submit" id="task-submit">Add task</button>
+  </form>
+
+  <h2>Filters</h2>
+  <div class="row">
+    <select id="filter-category" aria-label="Filter by category">
+      <option value="">All categories</option>
+    </select>
+    <select id="filter-status" aria-label="Filter by status">
+      <option value="">All statuses</option>
+      <option value="false">Incomplete</option>
+      <option value="true">Completed</option>
+    </select>
+  </div>
+
+  <h2>Tasks</h2>
+  <div id="task-list"></div>
+
+  <p><a id="statistics-link" href="statistics.html">Statistics</a></p>
+
+  <script src="app.js"></script>
+</body>
+</html>
