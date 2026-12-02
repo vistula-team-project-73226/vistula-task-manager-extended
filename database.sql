@@ -14,6 +14,11 @@ create table tasks (
 alter table categories enable row level security;
 alter table tasks enable row level security;
 
+grant usage on schema public to anon;
+grant select, insert, update, delete on table categories to anon;
+grant select, insert, update, delete on table tasks to anon;
+grant usage, select on all sequences in schema public to anon;
+
 create policy "public all categories" on categories
   for all to anon using (true) with check (true);
 create policy "public all tasks" on tasks
