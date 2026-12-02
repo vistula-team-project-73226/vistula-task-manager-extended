@@ -35,7 +35,7 @@ One-to-many. One category can contain many tasks, and each task belongs to one c
 
 ## Example REST API requests
 
-Base URL: `https://acxxwvzhalzbstvwbbii.supabase.co/rest/v1`
+Base URL: `https://rmmynxtjcnzjdqcdzuzv.supabase.co/rest/v1`
 
 | Method | Endpoint | Description |
 |---|---|---|
