@@ -48,5 +48,5 @@ Base URL: `https://rmmynxtjcnzjdqcdzuzv.supabase.co/rest/v1`
 
 ## Pull Requests
 
-- Statistics page implemented by my partner in this repository (merged): PASTE_LINK_HERE
-- Statistics page implemented by me in my partner's repository (merged): PASTE_LINK_HERE
+- Statistics page implemented by my partner in this repository (merged): https://github.com/vistula-team-project-73226/vistula-task-manager-extended/pull/1
+- Statistics page implemented by me in my partner's repository (merged): https://github.com/vistula-team-project-73405/vistula-task-manager-extended/pull/1
